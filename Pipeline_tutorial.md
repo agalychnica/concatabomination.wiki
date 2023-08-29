@@ -51,7 +51,7 @@ concatabomination_pipeline_v4_parallel -i <inputfile.nex> <options>
 ` -i   <input file>`
 
 
-This pipeline accepts input files in simple non-interleaved Nexus format (check the [**example file**](https://bitbucket.org/ksiuting/concatabomination/downloads/Gauthier_1986.coding.nex) "Gauthier_1986.coding.nex").
+This pipeline accepts input files in simple non-interleaved Nexus format (check the example file "Gauthier_1986.coding.nex").
 
 
 ### Very important: the names of taxa need to be in quotes (') and in NEXUS FORMAT.
@@ -60,7 +60,7 @@ This pipeline accepts input files in simple non-interleaved Nexus format (check 
 
 In order to illustrate the process, we will run a whole analysis from the start.
 
-First, download the example file [**here**](https://bitbucket.org/ksiuting/concatabomination/downloads/Gauthier_1986.coding.nex).
+First, make sure you have the example file "Gauthier_1986.coding.nex". (should come when cloning the repository).
 
 
 Then follow the Usage commands like this (with the example file in non-interleaved Nexus format).
@@ -166,7 +166,7 @@ Displays the options menu.
 
 ----
 
-## OUTPUT FILES: ##
+## OUTPUT FILES:
 
 The main output files will retain the name of the original input file, and have different terminations appended to the filename. From all these files, the ones in bold below are the ones you want to check the results and to run the network analysis of unstable taxa.
 
@@ -184,7 +184,8 @@ The main output files will retain the name of the original input file, and have 
 Using our example file, "Gauthier_1986.coding.nex", our 2 main result files are called "Gauthier_1986.coding.nex.completelist.txt" and "Gauthier_1986.coding.nex.taxonomicEqiv.sim.txt". 
 
 
-An example of how these files look are [**here**](https://bitbucket.org/ksiuting/concatabomination/downloads).
+An example of how these files look are available from the main code page (should come when cloning the repository).
+
 
 The file with a summary of the most unstable taxa with the number of taxonomic equivalents they have is the one ending in "completelist.txt". This file has 4 columns: the first column contains the names of the taxa; the second column has the number of D* (taxonomic equivalents type D found with our new method); the third column has the number taxonomic equivalences types A,B,C and E combined; and the fourth column is the total number of taxonomic equivalents (i.e. adding column 2 + column 3). The results are ranked by the total number of taxonomic equivalents (column 4) because the highest number of taxonomic equivalents that a taxon has, the more unstable it will be.
 
