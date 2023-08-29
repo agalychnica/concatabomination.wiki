@@ -1,4 +1,4 @@
-#F. A. Q. #
+# F. A. Q. 
 
 This section will contain answers to common questions found in the installation or running of the program. We hope to populate it more as we get more queries from the users.
 
