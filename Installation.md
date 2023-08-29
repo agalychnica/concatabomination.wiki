@@ -1,4 +1,3 @@
-## Instructions for installing
 
 You need a unix-based system (**Mac OS X** or **Linux**). You will also need to have **perl** installed.
 Type in  `perl -v`  in the command line (or in a *Terminal* window in Mac) to find out the version you have. If you don't have perl you can get it [here](http://www.perl.org/get.html).
