@@ -14,9 +14,8 @@ Download the latest version of our software [here](https://github.com/agalychnic
 
 ### Instructions on how to:
 
-  + **[INSTALL](https://bitbucket.org/ksiuting/concatabomination/wiki/Installation)** this software.
-  + **[USE](https://bitbucket.org/ksiuting/concatabomination/wiki/Pipeline_tutorial)** this software.
+  + **[INSTALL](https://github.com/agalychnica/concatabomination/wiki/Installation)** this software.
+  + **[USE](https://github.com/agalychnica/concatabomination/wiki/Pipeline_tutorial)** this software.
   + **[VISUALISE](https://bitbucket.org/ksiuting/concatabomination/downloads/CYTOSCAPE_TUTORIAL.pdf)** the results into a network in *Cytoscape*. (Warning: you need a pdf viewer).
-  + **[ANSWERS](https://bitbucket.org/ksiuting/concatabomination/wiki/FAQ)** to Frequently asked questions.
+  + **[ANSWERS](https://github.com/agalychnica/concatabomination/wiki/FAQ)** to Frequently asked questions.
 
-Browse through all the wiki pages [here](https://bitbucket.org/ksiuting/concatabomination/wiki/browse/).
