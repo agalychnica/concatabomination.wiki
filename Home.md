@@ -1,4 +1,4 @@
-Welcome to the concatabomination wiki!
+## Welcome to the concatabomination wiki!
 
 # CONCATABOMINATIONS
 
@@ -7,12 +7,12 @@ Rogue taxa can be phylogenetically unstable because of limited and extensive mis
 Cite this method: Siu-Ting K., Pisani D., Creevey C.J., Wilkinson M. (2015). Concatabominations: Identifying Unstable Taxa in Morphological Phylogenetics using a Heuristic Extension to Safe Taxonomic Reduction. Systematic Biology 64: 137-143.
 
 ----
-###DOWNLOAD###
+## DOWNLOAD
 
 Download the latest version of our software [here](https://github.com/agalychnica/concatabomination/archive/refs/heads/main.zip).
 
 
-###Instructions on how to:###
+### Instructions on how to:
 
   + **[INSTALL](https://bitbucket.org/ksiuting/concatabomination/wiki/Installation)** this software.
   + **[USE](https://bitbucket.org/ksiuting/concatabomination/wiki/Pipeline_tutorial)** this software.
