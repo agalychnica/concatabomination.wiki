@@ -46,7 +46,7 @@ For visualisation of instability of taxa, you will need **[Cytoscape](http://www
 
 Download version 2.8.3, the latest of the 2.x Series, for your corresponding Operating System (this version is requested because the tutorial is written to use this version of *Cytoscape*). If you are familiarised with *Cytoscape*, then give it a go with a newer version.
 
-Follow the tutorial provided in the downloads page on how to open and visualise the result file in *Cytoscape 2.8.3*.
+Follow the tutorial [CYTOSCAPE_TUTORIAL.pdf](https://github.com/agalychnica/concatabomination/files/12470009/CYTOSCAPE_TUTORIAL.pdf) on how to open and visualise the result file in *Cytoscape 2.8.3*.
 
 ----
 
